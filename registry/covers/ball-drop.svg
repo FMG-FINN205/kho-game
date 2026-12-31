@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5ca7cc"/>
+      <stop offset="52%" stop-color="#b4dbe8"/>
+      <stop offset="100%" stop-color="#fbe4cc"/>
+    </linearGradient>
+    <linearGradient id="pillar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#356a86"/>
+      <stop offset="50%" stop-color="#5090b0"/>
+      <stop offset="100%" stop-color="#2a566f"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fff6bd"/>
+      <stop offset="48%" stop-color="#ffc832"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </radialGradient>
+    <linearGradient id="safe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ece5da"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ccf5ef"/>
+      <stop offset="100%" stop-color="#96e0d7"/>
+    </linearGradient>
+    <linearGradient id="coral" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff8c94"/>
+      <stop offset="100%" stop-color="#f25f6d"/>
+    </linearGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#1d3c52" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Clean bright sky backdrop -->
+  <rect width="400" height="520" fill="url(#sky)"/>
+
+  <!-- Crisp soft clouds -->
+  <g opacity="0.92">
+    <ellipse cx="326" cy="140" rx="52" ry="19" fill="#f7fafc"/>
+    <circle cx="312" cy="128" r="19" fill="#ffffff"/>
+    <circle cx="340" cy="131" r="15" fill="#ffffff"/>
+    <ellipse cx="64" cy="240" rx="46" ry="17" fill="#ffffff" opacity="0.88"/>
+    <circle cx="52" cy="230" r="16" fill="#ffffff"/>
+    <ellipse cx="332" cy="390" rx="54" ry="19" fill="#ffffff" opacity="0.72"/>
+  </g>
+
+  <!-- Subtle distant Torii gate -->
+  <g opacity="0.82" transform="translate(34 294) scale(0.58)">
+    <rect x="6" y="0" width="110" height="12" rx="5" fill="#ffffff"/>
+    <rect x="16" y="22" width="90" height="9" rx="4" fill="#eef4f8"/>
+    <rect x="24" y="10" width="12" height="80" rx="4" fill="#ffffff"/>
+    <rect x="86" y="10" width="12" height="80" rx="4" fill="#ffffff"/>
+    <circle cx="61" cy="48" r="13" stroke="#eab676" stroke-width="4" fill="none"/>
+  </g>
+
+  <!-- Sparkles -->
+  <g fill="#ffffff" opacity="0.9">
+    <circle cx="298" cy="92" r="3"/>
+    <circle cx="346" cy="222" r="2.5"/>
+    <circle cx="72" cy="192" r="2.5"/>
+    <circle cx="290" cy="322" r="2.5"/>
+  </g>
+
+  <!-- Central Spire Pillar (starts below top title band for clean readability) -->
+  <rect x="164" y="110" width="76" height="410" fill="url(#pillar)"/>
+
+  <!-- Bottom Disk 3 -->
+  <g filter="url(#drop)">
+    <ellipse cx="202" cy="462" rx="122" ry="38" fill="#ddd4c6"/>
+    <ellipse cx="202" cy="448" rx="122" ry="38" fill="url(#safe)"/>
+    <path d="M202 448 L314 432 A122 38 0 0 1 268 480 Z" fill="url(#coral)"/>
+    <ellipse cx="202" cy="446" rx="40" ry="13" fill="url(#pillar)"/>
+  </g>
+
+  <!-- Mid Disk 2 + Drop Hoop -->
+  <g filter="url(#drop)">
+    <ellipse cx="202" cy="368" rx="126" ry="40" fill="#ddd4c6"/>
+    <ellipse cx="202" cy="354" rx="126" ry="40" fill="url(#safe)"/>
+    <path d="M202 354 L84 342 A126 40 0 0 1 154 318 Z" fill="url(#coral)"/>
+    <ellipse cx="298" cy="346" rx="22" ry="9" stroke="#ffffff" stroke-width="4.5" fill="none"/>
+    <ellipse cx="202" cy="352" rx="40" ry="13" fill="url(#pillar)"/>
+  </g>
+
+  <!-- Top Disk 1 with Mint Highlight & Paint Splatter -->
+  <g filter="url(#drop)">
+    <ellipse cx="202" cy="272" rx="130" ry="42" fill="#ddd4c6"/>
+    <ellipse cx="202" cy="258" rx="130" ry="42" fill="url(#safe)"/>
+    <path d="M202 258 L142 294 A130 42 0 0 0 262 294 Z" fill="url(#mint)"/>
+    <g fill="#5ec4d4" opacity="0.68">
+      <ellipse cx="202" cy="283" rx="23" ry="8"/>
+      <ellipse cx="182" cy="287" rx="10" ry="3.5" transform="rotate(-14 182 287)"/>
+      <ellipse cx="222" cy="285" rx="9" ry="3.5" transform="rotate(15 222 285)"/>
+      <circle cx="171" cy="282" r="2.6"/>
+      <circle cx="234" cy="289" r="2.6"/>
+    </g>
+    <ellipse cx="202" cy="256" rx="40" ry="13" fill="url(#pillar)"/>
+  </g>
+
+  <!-- Golden Hero Orb + Halo Ring -->
+  <g filter="url(#drop)">
+    <circle cx="202" cy="202" r="30" fill="url(#orb)"/>
+    <ellipse cx="192" cy="190" rx="10" ry="5.5" fill="#ffffff" opacity="0.58" transform="rotate(-24 192 190)"/>
+    <ellipse cx="202" cy="202" rx="40" ry="11" stroke="#fff7d6" stroke-width="5" fill="none" transform="rotate(-18 202 202)"/>
+  </g>
+</svg>
