@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T16:36:49.091Z",
+  "updatedAt": "2027-01-01T23:50:49.308Z",
   "hubMessage": "Kho Game — cập nhật game mới trực tiếp từ GitHub.",
   "games": [
     {
@@ -8,14 +8,14 @@
       "name": "Ball Drop",
       "subtitle": "Endless Piano Descent",
       "description": "Xoay trụ 3D dẫn quả bóng nảy theo giai điệu Piano qua 5 thế giới nghệ thuật Kinetic Monument. Vượt 9 cơ chế bẫy biến hóa, kích hoạt Super Smash và nhân điểm đến ×5!",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "category": "Arcade",
       "orientation": "portrait",
       "minShellVersion": 1,
       "entry": "index.html",
-      "sizeBytes": 356615,
-      "sha256": "63d086d477ff5dad24030634751a4b6879eaa2f9044f7ac31d289ed5b09bea51",
-      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/ball-drop-v1.1.0.zip",
+      "sizeBytes": 360760,
+      "sha256": "fe1924a2b0d041ad5f7287994a54f0d8b4fd7c54ef98ec8d8510a4f1038e8051",
+      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/ball-drop-v1.1.1.zip",
       "coverUrl": "./covers/ball-drop.svg",
       "accentColor": "#ffb703",
       "tags": [
@@ -25,15 +25,25 @@
         "Offline"
       ],
       "changelog": [
+        "v1.1.1: Thiết kế lại toàn bộ UI/UX chuẩn Warm-Cream Claymorphism (100% icon SVG, Cài đặt mới với thanh trượt tô màu & công tắc gạt iOS, Menu/HUD/Pause/Game Over đồng bộ Kho Game)",
         "v1.1.0: Tối ưu hiệu năng cho iPhone XS (loại bỏ clone material khi nảy, gộp object pool VFX, giảm 55% đa giác cung đĩa, làm nóng shader chống khựng)",
         "Thêm màn hình tải 3D mượt mà trước khi vào menu chống đơ khi mới mở",
         "Cân bằng lại độ khó tăng dần mượt mỗi mốc 50 điểm (khởi động nhẹ nhàng hơn)",
-        "Nâng cấp thanh Laze xoay dày sáng dễ nhận biết + tốc độ bắt đầu chậm rồi tăng dần theo mốc điểm cao",
-        "Tăng độ nổi bật cho các ô Nhân Điểm ×2/×3/×4/×5 với nền ngọc phát sáng + vòng hào quang"
+        "Nâng cấp thanh Laze xoay dày sáng dễ nhận biết + ô Nhân Điểm ×2/×3/×4/×5 nổi bật"
       ],
       "featured": true,
       "prebundled": true,
       "webPreviewUrl": "./games/ball-drop/index.html"
     }
-  ]
+  ],
+  "hub": {
+    "version": "1.2.0",
+    "minShellVersion": 2,
+    "sizeBytes": 28704,
+    "sha256": "5a132aa272b898b4c3817c9b83b42250d980fa2e28e4e5780f8ad411a088803b",
+    "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/hub-v1.2.0.zip",
+    "changelog": [
+      "Cập nhật giao diện Kho Game v1.2.0"
+    ]
+  }
 }
