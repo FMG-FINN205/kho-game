@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde8cf"/>
+      <stop offset="55%" stop-color="#fff3e3"/>
+      <stop offset="100%" stop-color="#f6dcc2"/>
+    </linearGradient>
+    <filter id="boardShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#5c3d28" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Clean warm backdrop (top-left clear for Hub title band) -->
+  <rect width="400" height="520" fill="url(#bg)"/>
+
+  <!-- Subtle decorative dots -->
+  <g fill="#e4b596" opacity="0.45">
+    <circle cx="332" cy="76" r="14"/>
+    <circle cx="356" cy="112" r="8"/>
+    <circle cx="54" cy="462" r="12"/>
+    <circle cx="348" cy="472" r="10"/>
+  </g>
+
+  <!-- Crisp White Caro Board with Black Grid -->
+  <g filter="url(#boardShadow)" transform="translate(46 154)">
+    <rect x="0" y="0" width="308" height="308" rx="16" fill="#ffffff" stroke="#1a1a1a" stroke-width="4.5"/>
+
+    <!-- Inner grid lines (5x5 showcase section) -->
+    <g stroke="#1a1a1a" stroke-width="2.2">
+      <line x1="61.6" y1="0" x2="61.6" y2="308"/>
+      <line x1="123.2" y1="0" x2="123.2" y2="308"/>
+      <line x1="184.8" y1="0" x2="184.8" y2="308"/>
+      <line x1="246.4" y1="0" x2="246.4" y2="308"/>
+      <line x1="0" y1="61.6" x2="308" y2="61.6"/>
+      <line x1="0" y1="123.2" x2="308" y2="123.2"/>
+      <line x1="0" y1="184.8" x2="308" y2="184.8"/>
+      <line x1="0" y1="246.4" x2="308" y2="246.4"/>
+    </g>
+
+    <!-- Highlight winning diagonal cells -->
+    <g fill="#fee2e2" opacity="0.72">
+      <rect x="2" y="2" width="58" height="58" rx="10"/>
+      <rect x="63" y="63" width="59" height="59"/>
+      <rect x="125" y="125" width="59" height="59"/>
+      <rect x="186" y="186" width="59" height="59"/>
+      <rect x="248" y="248" width="58" height="58" rx="10"/>
+    </g>
+
+    <!-- Red X marks along diagonal -->
+    <g stroke="#e02424" stroke-width="8.5" stroke-linecap="round">
+      <line x1="16" y1="16" x2="46" y2="46"/><line x1="46" y1="16" x2="16" y2="46"/>
+      <line x1="77" y1="77" x2="108" y2="108"/><line x1="108" y1="77" x2="77" y2="108"/>
+      <line x1="139" y1="139" x2="170" y2="170"/><line x1="170" y1="139" x2="139" y2="170"/>
+      <line x1="201" y1="201" x2="231" y2="231"/><line x1="231" y1="201" x2="201" y2="231"/>
+      <line x1="262" y1="262" x2="292" y2="292"/><line x1="292" y1="262" x2="262" y2="292"/>
+      <!-- Extra Red X -->
+      <line x1="77" y1="201" x2="108" y2="231"/><line x1="108" y1="201" x2="77" y2="231"/>
+    </g>
+
+    <!-- Blue O marks -->
+    <g stroke="#1d4ed8" stroke-width="8.5" fill="none">
+      <circle cx="154" cy="92.4" r="17"/>
+      <circle cx="215.6" cy="92.4" r="17"/>
+      <circle cx="92.4" cy="154" r="17"/>
+      <circle cx="215.6" cy="154" r="17"/>
+      <circle cx="154" cy="215.6" r="17"/>
+      <circle cx="154" cy="277.2" r="17"/>
+    </g>
+
+    <!-- Winning strike-through line -->
+    <line x1="22" y1="22" x2="286" y2="286" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity="0.88"/>
+    <line x1="22" y1="22" x2="286" y2="286" stroke="#e02424" stroke-width="6.5" stroke-linecap="round"/>
+  </g>
+</svg>
