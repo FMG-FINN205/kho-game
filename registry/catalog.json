@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T23:50:49.308Z",
+  "updatedAt": "2027-01-01T23:58:17.284Z",
   "hubMessage": "Kho Game — cập nhật game mới trực tiếp từ GitHub.",
   "games": [
     {
@@ -34,6 +34,38 @@
       "featured": true,
       "prebundled": true,
       "webPreviewUrl": "./games/ball-drop/index.html"
+    },
+    {
+      "id": "caro",
+      "name": "Cờ Caro",
+      "subtitle": "AI, Leo Tháp & WiFi 2 Máy",
+      "description": "Cờ Caro cổ điển nền trắng viền đen với quân X đỏ và O xanh cùng âm thanh bút viết giấy. Hỗ trợ 4 chế độ: Đấu với máy AI 3 cấp độ, Leo Tháp tăng độ khó theo từng tầng, 2 người chung máy, và 2 người 2 máy cùng mạng WiFi kèm bảng thành tích theo tài khoản.",
+      "version": "1.0.0",
+      "category": "Board",
+      "orientation": "portrait",
+      "minShellVersion": 1,
+      "entry": "index.html",
+      "sizeBytes": 41756,
+      "sha256": "e0c0c71a82dbd9d072ccf893558294e6e2318ca2e640c8d7a39d92a402a2427f",
+      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/caro-v1.0.0.zip",
+      "coverUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/covers/caro.svg",
+      "accentColor": "#ee5253",
+      "tags": [
+        "Caro",
+        "AI",
+        "Leo Tháp",
+        "2 Người",
+        "WiFi LAN"
+      ],
+      "changelog": [
+        "v1.0.0: Ra mắt Cờ Caro trên Kho Game với 4 chế độ: Đấu máy AI (3 cấp độ), Leo Tháp tăng dần độ khó, 2 người chung máy và 2 người 2 máy chung WiFi",
+        "Hỗ trợ 3 kích thước bàn cờ 12×12, 15×15, 19×19 và bật/tắt luật chặn 2 đầu (Caro VN)",
+        "Chống bấm nhầm 2 chạm thông minh, âm thanh bút viết giấy xoẹt xoẹt cùng hoạt ảnh vẽ nét mượt mà",
+        "Bảng thành tích & thống kê đối đầu chi tiết theo từng tài khoản khi đấu 2 máy WiFi và kỷ lục Leo Tháp"
+      ],
+      "featured": false,
+      "prebundled": false,
+      "webPreviewUrl": "./games/caro/index.html"
     }
   ],
   "hub": {
