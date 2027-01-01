@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T07:52:19.425Z",
+  "updatedAt": "2027-01-01T16:36:49.091Z",
   "hubMessage": "Kho Game — cập nhật game mới trực tiếp từ GitHub.",
   "games": [
     {
@@ -8,14 +8,14 @@
       "name": "Ball Drop",
       "subtitle": "Endless Piano Descent",
       "description": "Xoay trụ 3D dẫn quả bóng nảy theo giai điệu Piano qua 5 thế giới nghệ thuật Kinetic Monument. Vượt 9 cơ chế bẫy biến hóa, kích hoạt Super Smash và nhân điểm đến ×5!",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "category": "Arcade",
       "orientation": "portrait",
       "minShellVersion": 1,
       "entry": "index.html",
-      "sizeBytes": 354276,
-      "sha256": "a521e60d3cc6270951b384938872e30fe36d1b0f4980306de007feb2fbaff922",
-      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/ball-drop-v1.0.1.zip",
+      "sizeBytes": 356615,
+      "sha256": "63d086d477ff5dad24030634751a4b6879eaa2f9044f7ac31d289ed5b09bea51",
+      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/ball-drop-v1.1.0.zip",
       "coverUrl": "./covers/ball-drop.svg",
       "accentColor": "#ffb703",
       "tags": [
@@ -25,11 +25,11 @@
         "Offline"
       ],
       "changelog": [
-        "v1.0.1: Cân bằng góc nhìn & khoảng cách camera trên iPhone toàn màn hình (hiển thị đủ mây, cổng Torii & tỷ lệ tháp đẹp y hệt bản Web) + tăng độ nét Retina trong WKWebView",
-        "5 bối cảnh 3D Kinetic Monument chuyển mượt theo mốc điểm (0 / 50 / 150 / 300 / 500)",
-        "Bộ tổng hợp Piano 32 nốt 2 tay riêng từng bối cảnh + hiệu ứng vỡ bóng & kính vỡ vật lý",
-        "9 cơ chế bẫy & bậc biến hóa: gai trồi sụt, thanh quét, tường chắn đẩy văng, cổng đóng mở, tầng Domino, vòng sáng & ô nhân điểm ×2–×5",
-        "Cài đặt FPS (30/60/120/MAX), độ nhạy xoay trụ và khoảng cách camera trực tiếp"
+        "v1.1.0: Tối ưu hiệu năng cho iPhone XS (loại bỏ clone material khi nảy, gộp object pool VFX, giảm 55% đa giác cung đĩa, làm nóng shader chống khựng)",
+        "Thêm màn hình tải 3D mượt mà trước khi vào menu chống đơ khi mới mở",
+        "Cân bằng lại độ khó tăng dần mượt mỗi mốc 50 điểm (khởi động nhẹ nhàng hơn)",
+        "Nâng cấp thanh Laze xoay dày sáng dễ nhận biết + tốc độ bắt đầu chậm rồi tăng dần theo mốc điểm cao",
+        "Tăng độ nổi bật cho các ô Nhân Điểm ×2/×3/×4/×5 với nền ngọc phát sáng + vòng hào quang"
       ],
       "featured": true,
       "prebundled": true,
