@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T03:11:30.906Z",
+  "updatedAt": "2027-01-02T03:33:04.087Z",
   "hubMessage": "Kho Game — cập nhật game mới trực tiếp từ GitHub.",
   "games": [
     {
@@ -42,14 +42,14 @@
       "name": "Cờ Caro",
       "subtitle": "AI, Leo Tháp & WiFi 2 Máy",
       "description": "Cờ Caro cổ điển nền trắng viền đen với quân X đỏ và O xanh cùng âm thanh bút viết giấy. Hỗ trợ 4 chế độ: Đấu với máy AI 3 cấp độ, Leo Tháp tăng độ khó theo từng tầng, 2 người chung máy, và 2 người 2 máy cùng mạng WiFi kèm bảng thành tích theo tài khoản.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "category": "Board",
       "orientation": "portrait",
       "minShellVersion": 1,
       "entry": "index.html",
-      "sizeBytes": 43707,
-      "sha256": "ba395fd5bcc2f999e3e68a379cf92e1b384389cfa75289d3d2eb76ac7e818134",
-      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/caro-v1.0.2.zip",
+      "sizeBytes": 44311,
+      "sha256": "da1ecf2d64b91634505c515ac3712b0729b4415b11765003c862dbb59342e763",
+      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/caro-v1.0.3.zip",
       "coverUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/covers/caro.svg",
       "accentColor": "#ee5253",
       "tags": [
@@ -60,6 +60,7 @@
         "WiFi LAN"
       ],
       "changelog": [
+        "v1.0.3: Thêm cơ chế phát hiện Hòa sớm (Dead Position) tự xử hòa ngay khi cả hai bên không còn đường nào tạo thành 5 quân thắng (tôn trọng luật chặn 2 đầu & số lượt còn lại)",
         "v1.0.2: Thay âm bấm ← Kho Game (exitHub) bằng sóng sine trầm êm + chống rè cắt sóng WKWebView trên iPhone",
         "v1.0.1: Bổ sung bộ âm thanh giao diện UI đồng bộ Kho Game cho Menu 4 chế độ, toàn bộ Modal, Tab, Công tắc và nút thu phóng bàn cờ",
         "v1.0.0: Ra mắt Cờ Caro trên Kho Game với 4 chế độ: Đấu máy AI (3 cấp độ), Leo Tháp tăng dần độ khó, 2 người chung máy và 2 người 2 máy chung WiFi",
