@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde8cf"/>
+      <stop offset="55%" stop-color="#fff3e3"/>
+      <stop offset="100%" stop-color="#f6dcc2"/>
+    </linearGradient>
+    <linearGradient id="boardFrame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a06a44"/>
+      <stop offset="0.55" stop-color="#83522f"/>
+      <stop offset="1" stop-color="#5f3c24"/>
+    </linearGradient>
+    <linearGradient id="lightSq" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ecd8bb"/>
+      <stop offset="1" stop-color="#e3c79e"/>
+    </linearGradient>
+    <linearGradient id="darkSq" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b57f55"/>
+      <stop offset="1" stop-color="#a97249"/>
+    </linearGradient>
+    <linearGradient id="pcw" x1="0.18" y1="0.05" x2="0.82" y2="0.98">
+      <stop offset="0" stop-color="#fffdf6"/>
+      <stop offset="0.45" stop-color="#f8ead2"/>
+      <stop offset="0.82" stop-color="#ecd5b0"/>
+      <stop offset="1" stop-color="#dcbc8f"/>
+    </linearGradient>
+    <linearGradient id="pcb" x1="0.18" y1="0.05" x2="0.82" y2="0.98">
+      <stop offset="0" stop-color="#8a6048"/>
+      <stop offset="0.4" stop-color="#6a4433"/>
+      <stop offset="0.8" stop-color="#4a2d21"/>
+      <stop offset="1" stop-color="#331d15"/>
+    </linearGradient>
+    <radialGradient id="sqShine" cx="0.3" cy="0.25" r="0.8">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="boardShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#5c3d28" flood-opacity="0.24"/>
+    </filter>
+    <filter id="pieceShadow" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="5" stdDeviation="2.6" flood-color="#3e220a" flood-opacity="0.34"/>
+    </filter>
+  </defs>
+
+  <!-- Nền kem ấm, chừa khoảng trên-trái cho tiêu đề Hub -->
+  <rect width="400" height="520" fill="url(#bg)"/>
+
+  <!-- Chấm trang trí -->
+  <g fill="#e4b596" opacity="0.42">
+    <circle cx="336" cy="78" r="14"/>
+    <circle cx="360" cy="114" r="8"/>
+    <circle cx="44" cy="476" r="11"/>
+    <circle cx="52" cy="126" r="7"/>
+  </g>
+
+  <!-- Bàn cờ gỗ ấm -->
+  <g filter="url(#boardShadow)" transform="translate(40 190)">
+    <rect x="-11" y="-11" width="342" height="342" rx="24" fill="url(#boardFrame)"/>
+    <rect x="-11" y="-11" width="342" height="342" rx="24" fill="none" stroke="#4a2c18" stroke-width="2.5" opacity="0.55"/>
+    <rect x="0" y="0" width="320" height="320" rx="12" fill="#7e5332"/>
+
+    <!-- 64 ô gỗ -->
+    <g>
+      <!-- hàng 0 -->
+      <rect x="0" y="0" width="40" height="40" fill="url(#lightSq)"/><rect x="80" y="0" width="40" height="40" fill="url(#lightSq)"/><rect x="160" y="0" width="40" height="40" fill="url(#lightSq)"/><rect x="240" y="0" width="40" height="40" fill="url(#lightSq)"/>
+      <rect x="40" y="0" width="40" height="40" fill="url(#darkSq)"/><rect x="120" y="0" width="40" height="40" fill="url(#darkSq)"/><rect x="200" y="0" width="40" height="40" fill="url(#darkSq)"/><rect x="280" y="0" width="40" height="40" fill="url(#darkSq)"/>
+      <!-- hàng 1 -->
+      <rect x="40" y="40" width="40" height="40" fill="url(#lightSq)"/><rect x="120" y="40" width="40" height="40" fill="url(#lightSq)"/><rect x="200" y="40" width="40" height="40" fill="url(#lightSq)"/><rect x="280" y="40" width="40" height="40" fill="url(#lightSq)"/>
+      <rect x="0" y="40" width="40" height="40" fill="url(#darkSq)"/><rect x="80" y="40" width="40" height="40" fill="url(#darkSq)"/><rect x="160" y="40" width="40" height="40" fill="url(#darkSq)"/><rect x="240" y="40" width="40" height="40" fill="url(#darkSq)"/>
+      <!-- hàng 2 -->
+      <rect x="0" y="80" width="40" height="40" fill="url(#lightSq)"/><rect x="80" y="80" width="40" height="40" fill="url(#lightSq)"/><rect x="160" y="80" width="40" height="40" fill="url(#lightSq)"/><rect x="240" y="80" width="40" height="40" fill="url(#lightSq)"/>
+      <rect x="40" y="80" width="40" height="40" fill="url(#darkSq)"/><rect x="120" y="80" width="40" height="40" fill="url(#darkSq)"/><rect x="200" y="80" width="40" height="40" fill="url(#darkSq)"/><rect x="280" y="80" width="40" height="40" fill="url(#darkSq)"/>
+      <!-- hàng 3 -->
+      <rect x="40" y="120" width="40" height="40" fill="url(#lightSq)"/><rect x="120" y="120" width="40" height="40" fill="url(#lightSq)"/><rect x="200" y="120" width="40" height="40" fill="url(#lightSq)"/><rect x="280" y="120" width="40" height="40" fill="url(#lightSq)"/>
+      <rect x="0" y="120" width="40" height="40" fill="url(#darkSq)"/><rect x="80" y="120" width="40" height="40" fill="url(#darkSq)"/><rect x="160" y="120" width="40" height="40" fill="url(#darkSq)"/><rect x="240" y="120" width="40" height="40" fill="url(#darkSq)"/>
+      <!-- hàng 4 -->
+      <rect x="0" y="160" width="40" height="40" fill="url(#lightSq)"/><rect x="80" y="160" width="40" height="40" fill="url(#lightSq)"/><rect x="160" y="160" width="40" height="40" fill="url(#lightSq)"/><rect x="240" y="160" width="40" height="40" fill="url(#lightSq)"/>
+      <rect x="40" y="160" width="40" height="40" fill="url(#darkSq)"/><rect x="120" y="160" width="40" height="40" fill="url(#darkSq)"/><rect x="200" y="160" width="40" height="40" fill="url(#darkSq)"/><rect x="280" y="160" width="40" height="40" fill="url(#darkSq)"/>
+      <!-- hàng 5 -->
+      <rect x="40" y="200" width="40" height="40" fill="url(#lightSq)"/><rect x="120" y="200" width="40" height="40" fill="url(#lightSq)"/><rect x="200" y="200" width="40" height="40" fill="url(#lightSq)"/><rect x="280" y="200" width="40" height="40" fill="url(#lightSq)"/>
+      <rect x="0" y="200" width="40" height="40" fill="url(#darkSq)"/><rect x="80" y="200" width="40" height="40" fill="url(#darkSq)"/><rect x="160" y="200" width="40" height="40" fill="url(#darkSq)"/><rect x="240" y="200" width="40" height="40" fill="url(#darkSq)"/>
+      <!-- hàng 6 -->
+      <rect x="0" y="240" width="40" height="40" fill="url(#lightSq)"/><rect x="80" y="240" width="40" height="40" fill="url(#lightSq)"/><rect x="160" y="240" width="40" height="40" fill="url(#lightSq)"/><rect x="240" y="240" width="40" height="40" fill="url(#lightSq)"/>
+      <rect x="40" y="240" width="40" height="40" fill="url(#darkSq)"/><rect x="120" y="240" width="40" height="40" fill="url(#darkSq)"/><rect x="200" y="240" width="40" height="40" fill="url(#darkSq)"/><rect x="280" y="240" width="40" height="40" fill="url(#darkSq)"/>
+      <!-- hàng 7 -->
+      <rect x="40" y="280" width="40" height="40" fill="url(#lightSq)"/><rect x="120" y="280" width="40" height="40" fill="url(#lightSq)"/><rect x="200" y="280" width="40" height="40" fill="url(#lightSq)"/><rect x="280" y="280" width="40" height="40" fill="url(#lightSq)"/>
+      <rect x="0" y="280" width="40" height="40" fill="url(#darkSq)"/><rect x="80" y="280" width="40" height="40" fill="url(#darkSq)"/><rect x="160" y="280" width="40" height="40" fill="url(#darkSq)"/><rect x="240" y="280" width="40" height="40" fill="url(#darkSq)"/>
+    </g>
+
+    <!-- Ánh sáng dịu trên mặt bàn -->
+    <rect x="0" y="0" width="320" height="320" rx="12" fill="url(#sqShine)" opacity="0.16"/>
+
+    <!-- Ô nước vừa đi (f5) & ô Vua Đen bị chiếu (e7) -->
+    <rect x="200" y="120" width="40" height="40" fill="#fdd676" opacity="0.5"/>
+    <circle cx="180" cy="100" r="19" fill="#ee5253" opacity="0.55"/>
+    <circle cx="180" cy="100" r="26" fill="none" stroke="#ee5253" stroke-width="2.5" opacity="0.35"/>
+
+    <!-- Quân cờ đất sét -->
+    <g filter="url(#pieceShadow)">
+      <!-- Vua Đen (e7): r1 c4 -->
+      <g transform="translate(161.5 40) scale(0.43)">
+        <g fill="url(#pcb)" stroke="#24140c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M46.5 5 H53.5 V12 H60.5 V18.5 H53.5 V25.5 H46.5 V18.5 H39.5 V12 H46.5 Z"/>
+          <path d="M30 47 C27.5 37.5 32 29.5 39 27.5 C43 26.2 46.5 26 50 24 C53.5 26 57 26.2 61 27.5 C68 29.5 72.5 37.5 70 47 Z"/>
+          <path d="M30.5 47 H69.5 C71 52 68.5 55.5 64 57.5 H36 C31.5 55.5 29 52 30.5 47 Z"/>
+          <path d="M37.5 57.5 C39 66.5 35.5 72 31.5 79 H68.5 C64.5 72 61 66.5 62.5 57.5 Z"/>
+          <path d="M27 79 H73 C78 79 81 82.5 81 86.5 C81 90.5 78 93.5 73 93.5 H27 C22 93.5 19 90.5 19 86.5 C19 82.5 22 79 27 79 Z"/>
+        </g>
+        <ellipse cx="43" cy="35" rx="5" ry="3.4" fill="#f7d7ba" opacity="0.4" transform="rotate(-24 43 35)"/>
+      </g>
+
+      <!-- Mã Đen (b5): r4 c1 -->
+      <g transform="translate(41.5 160) scale(0.43)">
+        <g fill="url(#pcb)" stroke="#24140c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M30 79 C33 69 36 60 35 52 C30 48 25 42 25 35 C25 29 28 24 33 21 L31 11 L40.5 17 C46 13 53 12 59 15 C67 19 72 28 70 38 C68 48 62 55 61 63 C60 69 63 75 67 79 Z"/>
+          <path d="M27 79 H73 C78 79 81 82.5 81 86.5 C81 90.5 78 93.5 73 93.5 H27 C22 93.5 19 90.5 19 86.5 C19 82.5 22 79 27 79 Z"/>
+        </g>
+        <circle cx="37.5" cy="31" r="2.3" fill="#2a1710"/>
+        <path d="M50 20 C57 27 57 38 51 47" fill="none" stroke="#f7d7ba" stroke-width="3.4" stroke-linecap="round" opacity="0.35"/>
+      </g>
+
+      <!-- Hậu Trắng (f5): r3 c5 (ô vừa đi tới) -->
+      <g transform="translate(201.5 120) scale(0.43)">
+        <g fill="url(#pcw)" stroke="#a27344" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+          <circle cx="25" cy="18.5" r="4"/>
+          <circle cx="44" cy="12.5" r="4"/>
+          <circle cx="56" cy="12.5" r="4"/>
+          <circle cx="75" cy="18.5" r="4"/>
+          <path d="M31 43 L25.5 21 L39 33 L44 15.5 L50 30.5 L56 15.5 L61 33 L74.5 21 L69 43 Z"/>
+          <path d="M31 43 H69 C70.5 47.5 68.5 51 64 53 H36 C31.5 51 29.5 47.5 31 43 Z"/>
+          <path d="M37.5 53 C39 63 35.5 71 31.5 79 H68.5 C64.5 71 61 63 62.5 53 Z"/>
+          <path d="M27 79 H73 C78 79 81 82.5 81 86.5 C81 90.5 78 93.5 73 93.5 H27 C22 93.5 19 90.5 19 86.5 C19 82.5 22 79 27 79 Z"/>
+        </g>
+        <ellipse cx="44.5" cy="26" rx="3.6" ry="6" fill="#fff" opacity="0.6" transform="rotate(18 44.5 26)"/>
+        <ellipse cx="44.5" cy="62" rx="3.4" ry="8" fill="#fff" opacity="0.4"/>
+      </g>
+
+      <!-- Vua Trắng (d3): r5 c3 -->
+      <g transform="translate(121.5 200) scale(0.43)">
+        <g fill="url(#pcw)" stroke="#a27344" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M46.5 5 H53.5 V12 H60.5 V18.5 H53.5 V25.5 H46.5 V18.5 H39.5 V12 H46.5 Z"/>
+          <path d="M30 47 C27.5 37.5 32 29.5 39 27.5 C43 26.2 46.5 26 50 24 C53.5 26 57 26.2 61 27.5 C68 29.5 72.5 37.5 70 47 Z"/>
+          <path d="M30.5 47 H69.5 C71 52 68.5 55.5 64 57.5 H36 C31.5 55.5 29 52 30.5 47 Z"/>
+          <path d="M37.5 57.5 C39 66.5 35.5 72 31.5 79 H68.5 C64.5 72 61 66.5 62.5 57.5 Z"/>
+          <path d="M27 79 H73 C78 79 81 82.5 81 86.5 C81 90.5 78 93.5 73 93.5 H27 C22 93.5 19 90.5 19 86.5 C19 82.5 22 79 27 79 Z"/>
+        </g>
+        <ellipse cx="43" cy="35" rx="5" ry="3.4" fill="#fff" opacity="0.6" transform="rotate(-24 43 35)"/>
+        <ellipse cx="44.5" cy="64.5" rx="3.4" ry="7.5" fill="#fff" opacity="0.4"/>
+      </g>
+
+      <!-- Tốt Trắng (g2): r6 c6 -->
+      <g transform="translate(241.5 240) scale(0.43)">
+        <g fill="url(#pcw)" stroke="#a27344" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+          <circle cx="50" cy="35" r="13.5"/>
+          <rect x="39.5" y="45.5" width="21" height="8.5" rx="4.2"/>
+          <path d="M42 53.5 C42 63 37 70 32 79 L68 79 C63 70 58 63 58 53.5 Z"/>
+          <path d="M27 79 H73 C78 79 81 82.5 81 86.5 C81 90.5 78 93.5 73 93.5 H27 C22 93.5 19 90.5 19 86.5 C19 82.5 22 79 27 79 Z"/>
+        </g>
+        <ellipse cx="44.5" cy="30.5" rx="5" ry="3.6" fill="#fff" opacity="0.6" transform="rotate(-28 44.5 30.5)"/>
+      </g>
+    </g>
+
+    <!-- Toạ độ mờ góc bàn -->
+    <g font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" opacity="0.55">
+      <text x="329" y="314" fill="#fbeed9" text-anchor="end">h1</text>
+      <text x="6" y="13" fill="#8b5a2f">a8</text>
+    </g>
+  </g>
+
+  <!-- Biểu tượng vương miện nhỏ trang trí -->
+  <g transform="translate(308 132) rotate(8)" opacity="0.9">
+    <rect x="-26" y="-26" width="52" height="52" rx="16" fill="#fde8bc" stroke="#e5b762" stroke-width="2.5"/>
+    <path d="M-15 10 H15 M-13 8 L-16 -8 L-6 0 L0 -11 L6 0 L16 -8 L13 8 Z" fill="none" stroke="#7d4e11" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 -2)"/>
+  </g>
+</svg>
