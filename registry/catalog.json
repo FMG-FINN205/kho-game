@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T05:55:09.155Z",
+  "updatedAt": "2027-01-02T06:03:51.192Z",
   "hubMessage": "Kho Game — cập nhật game mới trực tiếp từ GitHub.",
   "games": [
     {
@@ -110,14 +110,14 @@
       "name": "Sạp Trái Cây",
       "subtitle": "Ghép Quả Giao Đơn",
       "description": "Ghép 3 trái cây đất sét mọng nước để hoàn thành đơn hàng cho khách mua sắm! Chinh phục 2 chế độ: Phiên Chợ Vô Tận tích điểm ăn thêm lượt đi và Leo Tháp Trái Cây với sương đá, thùng gỗ cùng 3 công cụ trợ giúp Xáo Bàn, Gậy Đập, Giao Nhanh.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "Puzzle",
       "orientation": "portrait",
       "minShellVersion": 1,
       "entry": "index.html",
-      "sizeBytes": 210430,
-      "sha256": "baa7d6317ff22a6a6cd5b9d5526c3b56c3848f571fadaef9c8b9417f74b9efcd",
-      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/fruit-market-v1.0.0.zip",
+      "sizeBytes": 212111,
+      "sha256": "9555d15c8b73c42a0c691535a002087f9bfa5b31a8deca010cbc0100b1299aec",
+      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/fruit-market-v1.0.1.zip",
       "coverUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/covers/fruit-market.jpg",
       "accentColor": "#259b5c",
       "tags": [
@@ -127,6 +127,7 @@
         "Leo Tháp"
       ],
       "changelog": [
+        "v1.0.1: Thêm hiệu ứng trái cây thu hoạch bay cong mượt xuyên màn hình rơi thẳng vào giỏ mây của đúng vị khách nhận đơn kèm vòng sáng, giọt nước ép, nhún giỏ và âm plop đồng bộ",
         "v1.0.0: Ra mắt Sạp Trái Cây trên Kho Game với phong cách đất sét nổi khối Warm-Cream Claymorphism",
         "Chế độ Phiên Chợ Vô Tận: thu hoạch trái cây giao đơn cho khách để ghi điểm và nhận thêm lượt đi theo độ khó đơn",
         "Chế độ Leo Tháp Trái Cây: chinh phục các tầng từ dễ đến khó với đơn VIP, Sương Đá và Thùng Gỗ",
