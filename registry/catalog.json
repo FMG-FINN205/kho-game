@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T06:03:51.192Z",
+  "updatedAt": "2027-01-02T14:41:06.511Z",
   "hubMessage": "Kho Game — cập nhật game mới trực tiếp từ GitHub.",
   "games": [
     {
@@ -136,6 +136,35 @@
       "featured": false,
       "prebundled": false,
       "webPreviewUrl": "./games/fruit-market/index.html"
+    },
+    {
+      "id": "chess",
+      "name": "Cờ Vua",
+      "subtitle": "AI 4 Cấp, Leo Tháp & WiFi 2 Máy",
+      "description": "Cờ Vua cổ điển trên bàn gỗ trầm ấm với quân Trắng kem và quân Đen nâu cacao nổi khối đất sét. Đầy đủ luật FIDE: nhập thành, bắt tốt qua đường, phong cấp, chiếu hết, hòa 50 nước, lặp 3 lần và thiếu quân. 4 chế độ: Đấu với Máy AI 4 cấp độ, Leo Tháp 10 tầng AI mạnh dần, 2 người chung máy và 2 máy WiFi LAN kèm gợi ý nước đi, hoàn tác, đồng hồ 10+0 / 5+3 và bảng thành tích theo tài khoản.",
+      "version": "1.0.0",
+      "category": "Board",
+      "orientation": "portrait",
+      "minShellVersion": 1,
+      "entry": "index.html",
+      "sizeBytes": 206431,
+      "sha256": "5882280ad23d537c08b9e3d69cad1bb1b7bfd5e7c42c352b27f6e2389a1a2052",
+      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/chess-v1.0.0.zip",
+      "coverUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/covers/chess.svg",
+      "accentColor": "#88548e",
+      "tags": [
+        "Cờ Vua",
+        "AI",
+        "Leo Tháp",
+        "2 Người",
+        "WiFi LAN"
+      ],
+      "changelog": [
+        "v1.0.0: Ra mắt Cờ Vua trên Kho Game với bàn gỗ trầm ấm mịn mờ, quân đất sét nổi khối cao & rõ nét; 4 chế độ (Đấu Máy 4 cấp, Leo Tháp 10 tầng, 2 Người, WiFi LAN), luật FIDE đầy đủ, gợi ý nước đi, hoàn tác, đồng hồ 10+0 / 5+3 và âm thanh gỗ gõ quân"
+      ],
+      "featured": false,
+      "prebundled": false,
+      "webPreviewUrl": "./games/chess/index.html"
     }
   ],
   "hub": {
