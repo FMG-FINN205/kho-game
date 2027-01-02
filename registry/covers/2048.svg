@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" fill="none">
+  <defs>
+    <linearGradient id="bg2048" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde9cf"/>
+      <stop offset="52%" stop-color="#fff3e3"/>
+      <stop offset="100%" stop-color="#f7d9b8"/>
+    </linearGradient>
+    <linearGradient id="tile2048" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="55%" stop-color="#f5b81b"/>
+      <stop offset="100%" stop-color="#ea8c0c"/>
+    </linearGradient>
+    <linearGradient id="tile1024" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9e67a5"/>
+      <stop offset="100%" stop-color="#7c4782"/>
+    </linearGradient>
+    <linearGradient id="tile512" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4a836"/>
+      <stop offset="100%" stop-color="#dd8414"/>
+    </linearGradient>
+    <linearGradient id="tile64" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f05a65"/>
+      <stop offset="100%" stop-color="#d73744"/>
+    </linearGradient>
+    <linearGradient id="tile16" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f79b65"/>
+      <stop offset="100%" stop-color="#e5753d"/>
+    </linearGradient>
+    <filter id="trayShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#7a4c28" flood-opacity="0.22"/>
+    </filter>
+    <filter id="goldGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#f59e0b" flood-opacity="0.48"/>
+    </filter>
+  </defs>
+
+  <!-- Clean warm backdrop (top-left left uncluttered for Hub title overlay) -->
+  <rect width="400" height="520" fill="url(#bg2048)"/>
+
+  <!-- Soft decorative clay dots & sparkles -->
+  <g fill="#e4b596" opacity="0.45">
+    <circle cx="334" cy="76" r="15"/>
+    <circle cx="358" cy="112" r="8"/>
+    <circle cx="52" cy="466" r="12"/>
+    <circle cx="348" cy="472" r="10"/>
+  </g>
+  <g fill="#ffffff" opacity="0.9">
+    <path d="M312 126 L316 135 L325 139 L316 143 L312 152 L308 143 L299 139 L308 135 Z"/>
+    <path d="M74 170 L77 176 L83 179 L77 182 L74 188 L71 182 L65 179 L71 176 Z"/>
+  </g>
+
+  <!-- Warm Claymorphism 3x3 Showcase Tray -->
+  <g filter="url(#trayShadow)" transform="translate(46 154)">
+    <!-- Outer Clay Tray -->
+    <rect x="0" y="0" width="308" height="308" rx="28" fill="#e9c4a3"/>
+    <rect x="0" y="0" width="308" height="298" rx="28" fill="#f3d8bc" stroke="#d9a57e" stroke-width="4"/>
+
+    <!-- Recessed Empty Slots -->
+    <rect x="18" y="18" width="82" height="82" rx="16" fill="#e6c4a4"/>
+    <rect x="113" y="18" width="82" height="82" rx="16" fill="#e6c4a4"/>
+    <rect x="208" y="18" width="82" height="82" rx="16" fill="#e6c4a4"/>
+    <rect x="18" y="113" width="82" height="82" rx="16" fill="#e6c4a4"/>
+    <rect x="113" y="113" width="82" height="82" rx="16" fill="#e6c4a4"/>
+    <rect x="208" y="113" width="82" height="82" rx="16" fill="#e6c4a4"/>
+    <rect x="18" y="208" width="82" height="82" rx="16" fill="#e6c4a4"/>
+    <rect x="113" y="208" width="82" height="82" rx="16" fill="#e6c4a4"/>
+    <rect x="208" y="208" width="82" height="82" rx="16" fill="#e6c4a4"/>
+
+    <!-- Row 1: Tile 2 (Cream) + Tile 16 (Coral Orange) -->
+    <g transform="translate(18 18)">
+      <rect x="0" y="6" width="82" height="76" rx="16" fill="#dec6ad"/>
+      <rect x="0" y="0" width="82" height="76" rx="16" fill="#fffaf2"/>
+      <rect x="4" y="3" width="74" height="8" rx="4" fill="#ffffff" opacity="0.8"/>
+      <text x="41" y="50" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Rounded', sans-serif" font-size="34" font-weight="900" fill="#5c4d42">2</text>
+    </g>
+
+    <g transform="translate(208 18)">
+      <rect x="0" y="6" width="82" height="76" rx="16" fill="#c75e2c"/>
+      <rect x="0" y="0" width="82" height="76" rx="16" fill="url(#tile16)"/>
+      <rect x="6" y="4" width="70" height="7" rx="3.5" fill="#ffffff" opacity="0.35"/>
+      <text x="41" y="49" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Rounded', sans-serif" font-size="32" font-weight="900" fill="#ffffff">16</text>
+    </g>
+
+    <!-- Row 2: Tile 64 (Ruby) + Tile 512 (Amber) -->
+    <g transform="translate(18 113)">
+      <rect x="0" y="6" width="82" height="76" rx="16" fill="#a8202c"/>
+      <rect x="0" y="0" width="82" height="76" rx="16" fill="url(#tile64)"/>
+      <rect x="6" y="4" width="70" height="7" rx="3.5" fill="#ffffff" opacity="0.3"/>
+      <text x="41" y="49" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Rounded', sans-serif" font-size="32" font-weight="900" fill="#ffffff">64</text>
+    </g>
+
+    <g transform="translate(113 113)">
+      <rect x="0" y="6" width="82" height="76" rx="16" fill="#b4670a"/>
+      <rect x="0" y="0" width="82" height="76" rx="16" fill="url(#tile512)"/>
+      <rect x="6" y="4" width="70" height="7" rx="3.5" fill="#ffffff" opacity="0.38"/>
+      <text x="41" y="48" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Rounded', sans-serif" font-size="27" font-weight="900" fill="#ffffff">512</text>
+    </g>
+
+    <!-- Row 3: Tile 1024 (Royal Plum) + Hero Tile 2048 (Golden Crown) -->
+    <g transform="translate(18 208)">
+      <rect x="0" y="6" width="82" height="76" rx="16" fill="#5b3061"/>
+      <rect x="0" y="0" width="82" height="76" rx="16" fill="url(#tile1024)"/>
+      <rect x="6" y="4" width="70" height="7" rx="3.5" fill="#ffffff" opacity="0.28"/>
+      <text x="41" y="47" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Rounded', sans-serif" font-size="23" font-weight="900" fill="#ffffff">1024</text>
+    </g>
+
+    <!-- Hero 2048 Tile (oversized highlight) -->
+    <g filter="url(#goldGlow)" transform="translate(113 200)">
+      <rect x="0" y="8" width="177" height="82" rx="18" fill="#b45309"/>
+      <rect x="0" y="0" width="177" height="82" rx="18" fill="url(#tile2048)" stroke="#fff7c2" stroke-width="3"/>
+      <rect x="10" y="6" width="157" height="9" rx="4.5" fill="#ffffff" opacity="0.45"/>
+      <text x="88.5" y="55" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Rounded', sans-serif" font-size="42" font-weight="900" fill="#3b2202" letter-spacing="1">2048</text>
+    </g>
+  </g>
+</svg>
