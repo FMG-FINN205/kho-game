@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T02:41:19.149Z",
+  "updatedAt": "2027-01-02T02:59:35.242Z",
   "hubMessage": "Kho Game — cập nhật game mới trực tiếp từ GitHub.",
   "games": [
     {
@@ -8,14 +8,14 @@
       "name": "Ball Drop",
       "subtitle": "Endless Piano Descent",
       "description": "Xoay trụ 3D dẫn quả bóng nảy theo giai điệu Piano qua 5 thế giới nghệ thuật Kinetic Monument. Vượt 9 cơ chế bẫy biến hóa, kích hoạt Super Smash và nhân điểm đến ×5!",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "category": "Arcade",
       "orientation": "portrait",
       "minShellVersion": 1,
       "entry": "index.html",
-      "sizeBytes": 360760,
-      "sha256": "fe1924a2b0d041ad5f7287994a54f0d8b4fd7c54ef98ec8d8510a4f1038e8051",
-      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/ball-drop-v1.1.1.zip",
+      "sizeBytes": 362081,
+      "sha256": "41a123c086975ceb33ea8c6fed0883611687340d5921e5c652845e1baae1e36b",
+      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/ball-drop-v1.1.2.zip",
       "coverUrl": "./covers/ball-drop.svg",
       "accentColor": "#ffb703",
       "tags": [
@@ -25,6 +25,7 @@
         "Offline"
       ],
       "changelog": [
+        "v1.1.2: Đồng bộ bộ âm thanh giao diện UI chuẩn Kho Game cho toàn bộ Menu, Cài đặt, Tạm dừng, thanh trượt và nút quay về Kho Game",
         "v1.1.1: Thiết kế lại toàn bộ UI/UX chuẩn Warm-Cream Claymorphism (100% icon SVG, Cài đặt mới với thanh trượt tô màu & công tắc gạt iOS, Menu/HUD/Pause/Game Over đồng bộ Kho Game)",
         "v1.1.0: Tối ưu hiệu năng cho iPhone XS (loại bỏ clone material khi nảy, gộp object pool VFX, giảm 55% đa giác cung đĩa, làm nóng shader chống khựng)",
         "Thêm màn hình tải 3D mượt mà trước khi vào menu chống đơ khi mới mở",
@@ -40,14 +41,14 @@
       "name": "Cờ Caro",
       "subtitle": "AI, Leo Tháp & WiFi 2 Máy",
       "description": "Cờ Caro cổ điển nền trắng viền đen với quân X đỏ và O xanh cùng âm thanh bút viết giấy. Hỗ trợ 4 chế độ: Đấu với máy AI 3 cấp độ, Leo Tháp tăng độ khó theo từng tầng, 2 người chung máy, và 2 người 2 máy cùng mạng WiFi kèm bảng thành tích theo tài khoản.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "Board",
       "orientation": "portrait",
       "minShellVersion": 1,
       "entry": "index.html",
-      "sizeBytes": 41756,
-      "sha256": "e0c0c71a82dbd9d072ccf893558294e6e2318ca2e640c8d7a39d92a402a2427f",
-      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/caro-v1.0.0.zip",
+      "sizeBytes": 43448,
+      "sha256": "224b984e60290622c37fba40bd5828804f4cd3aeba6152708af04836912bf824",
+      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/caro-v1.0.1.zip",
       "coverUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/covers/caro.svg",
       "accentColor": "#ee5253",
       "tags": [
@@ -58,6 +59,7 @@
         "WiFi LAN"
       ],
       "changelog": [
+        "v1.0.1: Bổ sung bộ âm thanh giao diện UI đồng bộ Kho Game cho Menu 4 chế độ, toàn bộ Modal, Tab, Công tắc và nút thu phóng bàn cờ",
         "v1.0.0: Ra mắt Cờ Caro trên Kho Game với 4 chế độ: Đấu máy AI (3 cấp độ), Leo Tháp tăng dần độ khó, 2 người chung máy và 2 người 2 máy chung WiFi",
         "Hỗ trợ 3 kích thước bàn cờ 12×12, 15×15, 19×19 và bật/tắt luật chặn 2 đầu (Caro VN)",
         "Chống bấm nhầm 2 chạm thông minh, âm thanh bút viết giấy xoẹt xoẹt cùng hoạt ảnh vẽ nét mượt mà",
@@ -72,14 +74,14 @@
       "name": "2048",
       "subtitle": "Trượt Gộp Đất Sét",
       "description": "Trượt 4 hướng để gộp các viên gạch số đất sét nổi khối từ 2 lên 2048 và chinh phục Endless 4096+. Hỗ trợ 3 kích thước bàn 4×4, 6×6, 8×8, Thử thách Hôm nay (Daily Seed), Bộ sưu tập ô số và Hoàn tác thông minh.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "Puzzle",
       "orientation": "portrait",
       "minShellVersion": 1,
       "entry": "index.html",
-      "sizeBytes": 27581,
-      "sha256": "789b00ea949524d7ea39f08e4c9037f09553c6102c56679dbdb6d9002e019f9c",
-      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/2048-v1.0.0.zip",
+      "sizeBytes": 28931,
+      "sha256": "37315f9997542bd8a37406934d682b405c3bbbe780292a23297d7fb4953ee9f5",
+      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/2048-v1.0.1.zip",
       "coverUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/covers/2048.svg",
       "accentColor": "#f59e0b",
       "tags": [
@@ -89,6 +91,7 @@
         "Endless"
       ],
       "changelog": [
+        "v1.0.1: Đồng bộ bộ âm thanh giao diện UI chuẩn Kho Game cho Menu, Modal Cài đặt/Bộ sưu tập/Tạm dừng, công tắc iOS và các nút điều khiển",
         "v1.0.0: Ra mắt 2048 trên Kho Game với phong cách đất sét nổi khối Warm-Cream Claymorphism và âm thanh Gỗ & Marimba êm dịu",
         "Hỗ trợ 3 kích thước bàn (4×4, 6×6, 8×8), chế độ Thử thách Hôm nay (Daily Seed) và Bộ sưu tập huy hiệu ô số",
         "Hoàn tác (Undo) chuẩn khôi phục cả trạng thái RNG (3 lượt miễn phí + thưởng khi ghép ô >= 256, tùy chọn không giới hạn trong Cài đặt)",
@@ -100,13 +103,13 @@
     }
   ],
   "hub": {
-    "version": "1.2.0",
+    "version": "1.2.1",
     "minShellVersion": 2,
-    "sizeBytes": 28704,
-    "sha256": "5a132aa272b898b4c3817c9b83b42250d980fa2e28e4e5780f8ad411a088803b",
-    "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/hub-v1.2.0.zip",
+    "sizeBytes": 32845,
+    "sha256": "fd973ab4c9c7e7855161fbeb3203bfb65c93f7d733cf0b420bd0ca55e584bb54",
+    "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/hub-v1.2.1.zip",
     "changelog": [
-      "Cập nhật giao diện Kho Game v1.2.0"
+      "v1.2.1: Bổ sung hệ thống âm thanh giao diện UI chuẩn Warm-Cream Ceramic & Wood (11 sắc thái) cho toàn bộ nút, Drawer, Modal và thêm công tắc bật/tắt Âm thanh giao diện trong Cài đặt"
     ]
   }
 }
