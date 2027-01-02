@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T02:59:35.242Z",
+  "updatedAt": "2027-01-02T03:11:30.906Z",
   "hubMessage": "Kho Game — cập nhật game mới trực tiếp từ GitHub.",
   "games": [
     {
@@ -8,14 +8,14 @@
       "name": "Ball Drop",
       "subtitle": "Endless Piano Descent",
       "description": "Xoay trụ 3D dẫn quả bóng nảy theo giai điệu Piano qua 5 thế giới nghệ thuật Kinetic Monument. Vượt 9 cơ chế bẫy biến hóa, kích hoạt Super Smash và nhân điểm đến ×5!",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "category": "Arcade",
       "orientation": "portrait",
       "minShellVersion": 1,
       "entry": "index.html",
-      "sizeBytes": 362081,
-      "sha256": "41a123c086975ceb33ea8c6fed0883611687340d5921e5c652845e1baae1e36b",
-      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/ball-drop-v1.1.2.zip",
+      "sizeBytes": 362340,
+      "sha256": "c707c9bc78f8f47dcccfa86fb1d3fb215c921844be38c362577db8e6f4e9d096",
+      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/ball-drop-v1.1.3.zip",
       "coverUrl": "./covers/ball-drop.svg",
       "accentColor": "#ffb703",
       "tags": [
@@ -25,6 +25,7 @@
         "Offline"
       ],
       "changelog": [
+        "v1.1.3: Thay âm bấm ← Kho Game (exitHub) bằng sóng sine trầm êm + chống rè cắt sóng WKWebView trên iPhone",
         "v1.1.2: Đồng bộ bộ âm thanh giao diện UI chuẩn Kho Game cho toàn bộ Menu, Cài đặt, Tạm dừng, thanh trượt và nút quay về Kho Game",
         "v1.1.1: Thiết kế lại toàn bộ UI/UX chuẩn Warm-Cream Claymorphism (100% icon SVG, Cài đặt mới với thanh trượt tô màu & công tắc gạt iOS, Menu/HUD/Pause/Game Over đồng bộ Kho Game)",
         "v1.1.0: Tối ưu hiệu năng cho iPhone XS (loại bỏ clone material khi nảy, gộp object pool VFX, giảm 55% đa giác cung đĩa, làm nóng shader chống khựng)",
@@ -41,14 +42,14 @@
       "name": "Cờ Caro",
       "subtitle": "AI, Leo Tháp & WiFi 2 Máy",
       "description": "Cờ Caro cổ điển nền trắng viền đen với quân X đỏ và O xanh cùng âm thanh bút viết giấy. Hỗ trợ 4 chế độ: Đấu với máy AI 3 cấp độ, Leo Tháp tăng độ khó theo từng tầng, 2 người chung máy, và 2 người 2 máy cùng mạng WiFi kèm bảng thành tích theo tài khoản.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "category": "Board",
       "orientation": "portrait",
       "minShellVersion": 1,
       "entry": "index.html",
-      "sizeBytes": 43448,
-      "sha256": "224b984e60290622c37fba40bd5828804f4cd3aeba6152708af04836912bf824",
-      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/caro-v1.0.1.zip",
+      "sizeBytes": 43707,
+      "sha256": "ba395fd5bcc2f999e3e68a379cf92e1b384389cfa75289d3d2eb76ac7e818134",
+      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/caro-v1.0.2.zip",
       "coverUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/covers/caro.svg",
       "accentColor": "#ee5253",
       "tags": [
@@ -59,6 +60,7 @@
         "WiFi LAN"
       ],
       "changelog": [
+        "v1.0.2: Thay âm bấm ← Kho Game (exitHub) bằng sóng sine trầm êm + chống rè cắt sóng WKWebView trên iPhone",
         "v1.0.1: Bổ sung bộ âm thanh giao diện UI đồng bộ Kho Game cho Menu 4 chế độ, toàn bộ Modal, Tab, Công tắc và nút thu phóng bàn cờ",
         "v1.0.0: Ra mắt Cờ Caro trên Kho Game với 4 chế độ: Đấu máy AI (3 cấp độ), Leo Tháp tăng dần độ khó, 2 người chung máy và 2 người 2 máy chung WiFi",
         "Hỗ trợ 3 kích thước bàn cờ 12×12, 15×15, 19×19 và bật/tắt luật chặn 2 đầu (Caro VN)",
@@ -74,14 +76,14 @@
       "name": "2048",
       "subtitle": "Trượt Gộp Đất Sét",
       "description": "Trượt 4 hướng để gộp các viên gạch số đất sét nổi khối từ 2 lên 2048 và chinh phục Endless 4096+. Hỗ trợ 3 kích thước bàn 4×4, 6×6, 8×8, Thử thách Hôm nay (Daily Seed), Bộ sưu tập ô số và Hoàn tác thông minh.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "category": "Puzzle",
       "orientation": "portrait",
       "minShellVersion": 1,
       "entry": "index.html",
-      "sizeBytes": 28931,
-      "sha256": "37315f9997542bd8a37406934d682b405c3bbbe780292a23297d7fb4953ee9f5",
-      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/2048-v1.0.1.zip",
+      "sizeBytes": 29207,
+      "sha256": "a83ccb0b9eda9837d0df689719b8fd3b7b4b08ca1d09c38b09283353e1c9773f",
+      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/2048-v1.0.2.zip",
       "coverUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/covers/2048.svg",
       "accentColor": "#f59e0b",
       "tags": [
@@ -91,6 +93,7 @@
         "Endless"
       ],
       "changelog": [
+        "v1.0.2: Thay âm bấm ← Kho Game (exitHub) bằng sóng sine trầm êm + chống rè cắt sóng WKWebView trên iPhone",
         "v1.0.1: Đồng bộ bộ âm thanh giao diện UI chuẩn Kho Game cho Menu, Modal Cài đặt/Bộ sưu tập/Tạm dừng, công tắc iOS và các nút điều khiển",
         "v1.0.0: Ra mắt 2048 trên Kho Game với phong cách đất sét nổi khối Warm-Cream Claymorphism và âm thanh Gỗ & Marimba êm dịu",
         "Hỗ trợ 3 kích thước bàn (4×4, 6×6, 8×8), chế độ Thử thách Hôm nay (Daily Seed) và Bộ sưu tập huy hiệu ô số",
@@ -103,12 +106,13 @@
     }
   ],
   "hub": {
-    "version": "1.2.1",
+    "version": "1.2.2",
     "minShellVersion": 2,
-    "sizeBytes": 32845,
-    "sha256": "fd973ab4c9c7e7855161fbeb3203bfb65c93f7d733cf0b420bd0ca55e584bb54",
-    "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/hub-v1.2.1.zip",
+    "sizeBytes": 33171,
+    "sha256": "9c3e901ec8b1d991483d4fae62df5f8b8b4b839de8ea1054ad7fdabaf96a43d5",
+    "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/hub-v1.2.2.zip",
     "changelog": [
+      "v1.2.2: Thay âm mở game (enterGame) bằng sóng sine êm ấm và chờ tắt sóng trước khi chuyển trang WKWebView, khắc phục triệt để tiếng rè/chói trên iPhone",
       "v1.2.1: Bổ sung hệ thống âm thanh giao diện UI chuẩn Warm-Cream Ceramic & Wood (11 sắc thái) cho toàn bộ nút, Drawer, Modal và thêm công tắc bật/tắt Âm thanh giao diện trong Cài đặt"
     ]
   }
