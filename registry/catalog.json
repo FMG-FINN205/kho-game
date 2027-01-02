@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T23:58:17.284Z",
+  "updatedAt": "2027-01-02T02:41:19.149Z",
   "hubMessage": "Kho Game — cập nhật game mới trực tiếp từ GitHub.",
   "games": [
     {
@@ -66,6 +66,37 @@
       "featured": false,
       "prebundled": false,
       "webPreviewUrl": "./games/caro/index.html"
+    },
+    {
+      "id": "2048",
+      "name": "2048",
+      "subtitle": "Trượt Gộp Đất Sét",
+      "description": "Trượt 4 hướng để gộp các viên gạch số đất sét nổi khối từ 2 lên 2048 và chinh phục Endless 4096+. Hỗ trợ 3 kích thước bàn 4×4, 6×6, 8×8, Thử thách Hôm nay (Daily Seed), Bộ sưu tập ô số và Hoàn tác thông minh.",
+      "version": "1.0.0",
+      "category": "Puzzle",
+      "orientation": "portrait",
+      "minShellVersion": 1,
+      "entry": "index.html",
+      "sizeBytes": 27581,
+      "sha256": "789b00ea949524d7ea39f08e4c9037f09553c6102c56679dbdb6d9002e019f9c",
+      "zipUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/packages/2048-v1.0.0.zip",
+      "coverUrl": "https://raw.githubusercontent.com/FMG-FINN205/kho-game/main/registry/covers/2048.svg",
+      "accentColor": "#f59e0b",
+      "tags": [
+        "Puzzle",
+        "Offline",
+        "Daily",
+        "Endless"
+      ],
+      "changelog": [
+        "v1.0.0: Ra mắt 2048 trên Kho Game với phong cách đất sét nổi khối Warm-Cream Claymorphism và âm thanh Gỗ & Marimba êm dịu",
+        "Hỗ trợ 3 kích thước bàn (4×4, 6×6, 8×8), chế độ Thử thách Hôm nay (Daily Seed) và Bộ sưu tập huy hiệu ô số",
+        "Hoàn tác (Undo) chuẩn khôi phục cả trạng thái RNG (3 lượt miễn phí + thưởng khi ghép ô >= 256, tùy chọn không giới hạn trong Cài đặt)",
+        "Bộ đệm thao tác 140ms giúp vuốt nhanh liên tiếp siêu mượt ở 60fps trên iPhone"
+      ],
+      "featured": false,
+      "prebundled": false,
+      "webPreviewUrl": "./games/2048/index.html"
     }
   ],
   "hub": {
